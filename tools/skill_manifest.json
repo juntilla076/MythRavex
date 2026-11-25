@@ -1,0 +1,1082 @@
+{
+  "kaelen/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 1/Kaelen/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 326,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      446,
+      446,
+      446,
+      446,
+      446
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Kaelen/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "kaelen/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 1/Kaelen/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Kaelen/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "kurogane/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 1/Kurogane/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Kurogane/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "kurogane/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 1/Kurogane/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 326,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Kurogane/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "nyx/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 1/Nyx/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      451,
+      451,
+      451,
+      451,
+      451
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Nyx/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "nyx/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 1/Nyx/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Nyx/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "seraphine/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 1/Seraphine/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Seraphine/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "seraphine/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 1/Seraphine/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Seraphine/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "zephyr/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 1/Zephyr/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Zephyr/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "zephyr/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 1/Zephyr/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454,
+      454
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 1/Zephyr/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "axiom/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 2/Axiom/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      444,
+      444,
+      444,
+      444,
+      444
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Axiom/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "axiom/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 2/Axiom/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      445,
+      445,
+      445,
+      445,
+      445,
+      445,
+      445,
+      445
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Axiom/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "brakka/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 2/Brakka/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      445,
+      445,
+      445,
+      445,
+      445
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Brakka/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "volt/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 2/Volt/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      445,
+      445,
+      445,
+      445,
+      445
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Volt/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "volt/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 2/Volt/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      442,
+      442,
+      442,
+      442,
+      442,
+      442,
+      442,
+      442
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Volt/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "raze/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 2/Raze/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      441,
+      441,
+      441,
+      441,
+      441
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Raze/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "raze/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 2/Raze/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      449,
+      449,
+      449,
+      449,
+      449,
+      449,
+      449,
+      449
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Raze/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "vek/skill_special": {
+    "path": "res://MythRavex/Fighters/Player 2/Vek/special.png",
+    "count": 5,
+    "cols": 5,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      445,
+      445,
+      445,
+      445,
+      445
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 2560,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Vek/special_vfx.png",
+      "count": 5,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "vek/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 2/Vek/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      450,
+      450,
+      450,
+      450,
+      450,
+      450,
+      450,
+      450
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Vek/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  },
+  "brakka/skill_ultimate": {
+    "path": "res://MythRavex/Fighters/Player 2/Brakka/ultimate.png",
+    "count": 8,
+    "cols": 8,
+    "rows": 1,
+    "cell_w": 512,
+    "cell_h": 512,
+    "scale_h": 328,
+    "feet": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "feet_y": [
+      451,
+      451,
+      451,
+      451,
+      451,
+      451,
+      451,
+      451
+    ],
+    "centers": [
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268,
+      268
+    ],
+    "rects": [
+      "Rect2(0, 0, 512, 512)",
+      "Rect2(512, 0, 512, 512)",
+      "Rect2(1024, 0, 512, 512)",
+      "Rect2(1536, 0, 512, 512)",
+      "Rect2(2048, 0, 512, 512)",
+      "Rect2(2560, 0, 512, 512)",
+      "Rect2(3072, 0, 512, 512)",
+      "Rect2(3584, 0, 512, 512)"
+    ],
+    "source": {
+      "w": 4096,
+      "h": 512
+    },
+    "vfx": {
+      "path": "res://MythRavex/Fighters/Player 2/Brakka/ultimate_vfx.png",
+      "count": 8,
+      "cell_w": 512,
+      "cell_h": 512
+    },
+    "padding": 12
+  }
+}

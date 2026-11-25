@@ -1,0 +1,240 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://MythRavex/selection_background.png" id="1_bg"]
+[ext_resource type="Script" path="res://scripts/character_select.gd" id="2_select"]
+
+[sub_resource type="Gradient" id="Gradient_top"]
+offsets = PackedFloat32Array(0, 1)
+colors = PackedColorArray(0.0117647, 0.0196078, 0.0431373, 0.82, 0.0117647, 0.0196078, 0.0431373, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_top"]
+gradient = SubResource("Gradient_top")
+width = 8
+height = 64
+fill_from = Vector2(0.5, 0)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="Gradient" id="Gradient_bottom"]
+offsets = PackedFloat32Array(0, 1)
+colors = PackedColorArray(0.0117647, 0.0196078, 0.0431373, 0, 0.0117647, 0.0196078, 0.0431373, 0.9)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bottom"]
+gradient = SubResource("Gradient_bottom")
+width = 8
+height = 64
+fill_from = Vector2(0.5, 0)
+fill_to = Vector2(0.5, 1)
+
+[node name="CharacterSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_select")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TopShade" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_right = 1.0
+offset_bottom = 240.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_top")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="BottomShade" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -400.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_bottom")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -700.0
+offset_top = 30.0
+offset_right = 700.0
+offset_bottom = 90.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.929412, 0.980392, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.95)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 44
+text = "SELECT YOUR FIGHTER"
+horizontal_alignment = 1
+
+[node name="ModeLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_top = 92.0
+offset_right = 400.0
+offset_bottom = 118.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.352941, 0.85098, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+text = "ARCADE MODE"
+horizontal_alignment = 1
+
+[node name="Preview" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -500.0
+offset_top = 104.0
+offset_right = 500.0
+offset_bottom = 612.0
+grow_horizontal = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FighterName" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -600.0
+offset_top = 618.0
+offset_right = 600.0
+offset_bottom = 678.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.016, 0.05, 0.09, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 44
+text = "KAELEN"
+horizontal_alignment = 1
+
+[node name="PlayerTag" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_top = 680.0
+offset_right = 400.0
+offset_bottom = 704.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.352941, 0.85098, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+text = "PLAYER 1"
+horizontal_alignment = 1
+
+[node name="Locked" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -460.0
+offset_top = 34.0
+offset_right = -40.0
+offset_bottom = 64.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 0.619608, 0.247059, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 2
+
+[node name="GridWrap" type="CenterContainer" parent="."]
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -640.0
+offset_top = 712.0
+offset_right = 640.0
+offset_bottom = 1024.0
+grow_horizontal = 2
+
+[node name="Grid" type="GridContainer" parent="GridWrap"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 5
+
+[node name="Stats" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 100.0
+offset_top = 614.0
+offset_right = 340.0
+offset_bottom = 710.0
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="Atk" type="Label" parent="Stats"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.88, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+text = "ATK  88"
+
+[node name="Def" type="Label" parent="Stats"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.88, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+text = "DEF  72"
+
+[node name="Hp" type="Label" parent="Stats"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.88, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+text = "HP  850"
+
+[node name="Footer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -52.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+alignment = 1
+
+[node name="Hint" type="Label" parent="Footer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.658824, 0.752941, 0.878431, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+text = "ARROWS   MOVE          ENTER   CONFIRM          ESC   MAIN MENU"

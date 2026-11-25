@@ -1,0 +1,614 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/battle.gd" id="1_battle"]
+[ext_resource type="Script" path="res://scripts/match_flow.gd" id="2_flow"]
+[ext_resource type="Script" path="res://scripts/cpu_opponent.gd" id="3_cpu"]
+[ext_resource type="Script" path="res://scripts/combat_impact.gd" id="4_impact"]
+[ext_resource type="Script" path="res://scripts/skill_vfx.gd" id="5_skill_vfx"]
+
+[sub_resource type="Gradient" id="Gradient_top"]
+offsets = PackedFloat32Array(0, 1)
+colors = PackedColorArray(0.0117647, 0.0196078, 0.0431373, 0.85, 0.0117647, 0.0196078, 0.0431373, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_top"]
+gradient = SubResource("Gradient_top")
+width = 8
+height = 64
+fill_from = Vector2(0.5, 0)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_result_normal"]
+content_margin_left = 28.0
+content_margin_top = 8.0
+content_margin_right = 22.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0313726, 0.0509804, 0.101961, 0.88)
+border_width_left = 3
+border_color = Color(0.270588, 0.72549, 1, 0.45)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_result_pressed"]
+content_margin_left = 28.0
+content_margin_top = 8.0
+content_margin_right = 22.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0196078, 0.0392157, 0.0784314, 0.94)
+border_width_left = 5
+border_color = Color(0.352941, 0.85098, 1, 0.9)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_result_hover"]
+content_margin_left = 28.0
+content_margin_top = 8.0
+content_margin_right = 22.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0705882, 0.160784, 0.258824, 0.88)
+border_width_left = 5
+border_color = Color(0.352941, 0.85098, 1, 0.9)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_result_focus"]
+content_margin_left = 28.0
+content_margin_top = 8.0
+content_margin_right = 22.0
+content_margin_bottom = 8.0
+bg_color = Color(0.129412, 0.678431, 0.878431, 0.96)
+border_width_left = 6
+border_color = Color(0.85098, 0.980392, 1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 8.0
+expand_margin_top = 2.0
+expand_margin_right = 8.0
+expand_margin_bottom = 2.0
+shadow_color = Color(0.196078, 0.752941, 1, 0.45)
+shadow_size = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0.0196078, 0.0313726, 0.0627451, 0.8)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.352941, 0.752941, 1, 0.5)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="Battle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_battle")
+
+[node name="MatchFlow" type="Node" parent="."]
+script = ExtResource("2_flow")
+
+[node name="CpuOpponent" type="Node" parent="."]
+script = ExtResource("3_cpu")
+engage_distance = 260.0
+strike_range = 330.0
+personal_space = 190.0
+block_chance = 0.4
+combo_chance = 0.25
+
+[node name="Background" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TopShade" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_right = 1.0
+offset_bottom = 260.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_top")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="P1Fighter" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = -160.0
+offset_top = 340.0
+offset_right = 1020.0
+offset_bottom = 980.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="P2Fighter" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 900.0
+offset_top = 340.0
+offset_right = 2080.0
+offset_bottom = 980.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SkillVfx" type="Node2D" parent="."]
+script = ExtResource("5_skill_vfx")
+
+[node name="CombatImpact" type="Node2D" parent="."]
+script = ExtResource("4_impact")
+
+[node name="P1Name" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 60.0
+offset_top = 34.0
+offset_right = 560.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(0.929412, 0.980392, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.95)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 28
+text = "KAELEN"
+
+[node name="P2Name" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -560.0
+offset_top = 34.0
+offset_right = -60.0
+offset_bottom = 70.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.929412, 0.980392, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.95)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 2
+
+[node name="P1BarFrame" type="Panel" parent="."]
+layout_mode = 1
+offset_left = 60.0
+offset_top = 92.0
+offset_right = 700.0
+offset_bottom = 124.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
+
+[node name="P1Fill" type="ColorRect" parent="P1BarFrame"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = -3.0
+offset_bottom = -3.0
+mouse_filter = 2
+color = Color(0.207843, 0.85098, 1, 1)
+
+[node name="P2BarFrame" type="Panel" parent="."]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -700.0
+offset_top = 92.0
+offset_right = -60.0
+offset_bottom = 124.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
+
+[node name="P2Fill" type="ColorRect" parent="P2BarFrame"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = -3.0
+offset_bottom = -3.0
+mouse_filter = 2
+color = Color(1, 0.619608, 0.247059, 1)
+
+[node name="P1RoundPips" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 60.0
+offset_top = 132.0
+offset_right = 460.0
+offset_bottom = 144.0
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="P2RoundPips" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -460.0
+offset_top = 132.0
+offset_right = -60.0
+offset_bottom = 144.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="P1Combo" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 60.0
+offset_top = 152.0
+offset_right = 420.0
+offset_bottom = 182.0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="P1ComboLabel" type="Label" parent="P1Combo"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.207843, 0.85098, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "H  —  COMBO READY"
+
+[node name="P1ComboTrack" type="Panel" parent="P1Combo"]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
+
+[node name="P1ComboFill" type="ColorRect" parent="P1Combo/P1ComboTrack"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = -1.0
+offset_bottom = -1.0
+mouse_filter = 2
+color = Color(0.207843, 0.85098, 1, 1)
+
+[node name="P2Combo" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -420.0
+offset_top = 152.0
+offset_right = -60.0
+offset_bottom = 182.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="P2ComboLabel" type="Label" parent="P2Combo"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.619608, 0.247059, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 16
+text = "NUM 6  —  COMBO READY"
+horizontal_alignment = 2
+
+[node name="P2ComboTrack" type="Panel" parent="P2Combo"]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
+
+[node name="P2ComboFill" type="ColorRect" parent="P2Combo/P2ComboTrack"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = -1.0
+offset_bottom = -1.0
+mouse_filter = 2
+color = Color(1, 0.619608, 0.247059, 1)
+
+[node name="RoundLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 36.0
+offset_right = 200.0
+offset_bottom = 68.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.85098, 0.937255, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.95)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 26
+text = "ROUND 1"
+horizontal_alignment = 1
+
+[node name="MatchLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -260.0
+offset_top = 72.0
+offset_right = 260.0
+offset_bottom = 92.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.352941, 0.85098, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+text = "BEST OF THREE   •   FIRST TO 2"
+horizontal_alignment = 1
+
+[node name="Announcement" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -820.0
+offset_top = 320.0
+offset_right = 820.0
+offset_bottom = 470.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.95)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 90
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EndHint" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -600.0
+offset_top = -120.0
+offset_right = 600.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.658824, 0.752941, 0.878431, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 22
+text = "PRESS ENTER  —  RETURN TO MAIN MENU"
+horizontal_alignment = 1
+
+[node name="ControlHint" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -70.0
+offset_right = 1840.0
+offset_bottom = -20.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.658824, 0.752941, 0.878431, 0.7)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14
+text = "P1   A/D MOVE  HOLD BACK BLOCK  S+BACK LOW BLOCK  W JUMP  S CROUCH  F PUNCH  G KICK  H COMBO  J SPECIAL  K ULTIMATE\nP2   ARROWS MOVE  HOLD BACK BLOCK  DOWN+BACK LOW BLOCK  UP JUMP  DOWN CROUCH  NUM 4/5 PUNCH/KICK  NUM 6 COMBO  NUM 8 SPECIAL  NUM 9 ULTIMATE"
+
+[node name="PauseOverlay" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="PauseOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0117647, 0.0196078, 0.0431373, 0.75)
+
+[node name="PausedLabel" type="Label" parent="PauseOverlay"]
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -140.0
+offset_right = 500.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.95)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 72
+text = "PAUSED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PauseHints" type="Label" parent="PauseOverlay"]
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -700.0
+offset_top = 20.0
+offset_right = 700.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.658824, 0.752941, 0.878431, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 20
+text = "ESC   RESUME          R   RESTART MATCH          BACKSPACE   MAIN MENU"
+horizontal_alignment = 1
+
+[node name="ResultsOverlay" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="ResultsOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.0117647, 0.0196078, 0.0431373, 0.86)
+
+[node name="ResultTitle" type="Label" parent="ResultsOverlay"]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -800.0
+offset_top = -260.0
+offset_right = 800.0
+offset_bottom = -140.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.95)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 68
+text = "WINNER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultScore" type="Label" parent="ResultsOverlay"]
+unique_name_in_owner = true
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -600.0
+offset_top = -126.0
+offset_right = 600.0
+offset_bottom = -86.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.352941, 0.85098, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0196078, 0.0431373, 0.9)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 26
+text = "ROUNDS  0  —  0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultButtons" type="VBoxContainer" parent="ResultsOverlay"]
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -6.0
+offset_right = 200.0
+offset_bottom = 208.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="RematchButton" type="Button" parent="ResultsOverlay/ResultButtons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878431, 0.933333, 1, 1)
+theme_override_colors/font_focus_color = Color(0.0196078, 0.0588235, 0.101961, 1)
+theme_override_colors/font_pressed_color = Color(0.760784, 0.94902, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0235294, 0.0470588, 0.85)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_result_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_result_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_result_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_result_focus")
+text = "REMATCH"
+
+[node name="ResultsSelectButton" type="Button" parent="ResultsOverlay/ResultButtons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878431, 0.933333, 1, 1)
+theme_override_colors/font_focus_color = Color(0.0196078, 0.0588235, 0.101961, 1)
+theme_override_colors/font_pressed_color = Color(0.760784, 0.94902, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0235294, 0.0470588, 0.85)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_result_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_result_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_result_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_result_focus")
+text = "CHARACTER SELECTION"
+
+[node name="ResultsMenuButton" type="Button" parent="ResultsOverlay/ResultButtons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.878431, 0.933333, 1, 1)
+theme_override_colors/font_focus_color = Color(0.0196078, 0.0588235, 0.101961, 1)
+theme_override_colors/font_pressed_color = Color(0.760784, 0.94902, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.0117647, 0.0235294, 0.0470588, 0.85)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_result_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_result_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_result_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_result_focus")
+text = "MAIN MENU"
